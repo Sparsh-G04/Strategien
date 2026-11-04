@@ -1,0 +1,26 @@
+[
+  {
+    "id": "tm1",
+    "name": "Vibha Pandey",
+    "sport": "CEO",
+    "photo": "https://picsum.photos/seed/mentor-1/400/400"
+  },
+  {
+    "id": "tm2",
+    "name": "Animesh Gupta",
+    "sport": "Executive Director – Business Development",
+    "photo": "/team/tm2.jpeg"
+  },
+  {
+    "id": "tm3",
+    "name": "Karan Dhingra",
+    "sport": "Director - Sports Academy Operations",
+    "photo": "/team/tm3.jpeg"
+  },
+  {
+    "id": "tm4",
+    "name": "Gyanendra Prajapati",
+    "sport": "Director - Sports Infrastructure",
+    "photo": "https://picsum.photos/seed/mentor-4/400/400"
+  }
+]

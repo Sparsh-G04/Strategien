@@ -1,0 +1,60 @@
+[
+  {
+    "sport": "cricket",
+    "categories": [
+      {
+        "label": "Under 15",
+        "events": [
+          {
+            "id": "cri-u15-summer-cup",
+            "title": "Summer Junior Cricket Cup",
+            "date": "2026-07",
+            "desc": "A 3-day knockout tournament for budding cricketers under 15. Trophies, medals, and scouting opportunities.",
+            "thumbnails": [
+              "https://picsum.photos/seed/cri-u15-a/600/400",
+              "https://picsum.photos/seed/cri-u15-b/600/400"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sport": "skating",
+    "categories": [
+      {
+        "label": "Under 15",
+        "events": [
+          {
+            "id": "ska-u15-speed",
+            "title": "Junior Speed Skating Meet",
+            "date": "2026-06",
+            "desc": "Timed speed trials on the indoor track with age-group heats and finals.",
+            "thumbnails": [
+              "https://picsum.photos/seed/ska-u15-a/600/400"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sport": "chess",
+    "categories": [
+      {
+        "label": "Under 13",
+        "events": [
+          {
+            "id": "che-u13-blitz",
+            "title": "Blitz Chess Championship",
+            "date": "2026-09",
+            "desc": "Fast-paced 5-minute blitz rounds. Swiss format, 7 rounds, live pairings.",
+            "thumbnails": [
+              "https://picsum.photos/seed/che-u13-a/600/400"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

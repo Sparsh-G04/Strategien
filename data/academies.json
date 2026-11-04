@@ -1,0 +1,95 @@
+[
+  {
+    "sport": "cricket",
+    "academies": [
+      {
+        "id": "cri-1",
+        "name": "Strategien Cricket Academy",
+        "location": "Strategien Cricket Academy",
+        "lat": 28.631415200626055,
+        "lng": 77.31450256518987,
+        "phone": "+918368662575",
+        "phone2": "+919811922193"
+      },
+      {
+        "id": "cri-2",
+        "name": "Strategien Cricket Ground",
+        "location": "Strategien Cricket Ground",
+        "lat": 28.479320854203547,
+        "lng": 77.4125363,
+        "phone": "+918368662575",
+        "phone2": "+919811922193"
+      }
+    ]
+  },
+  {
+    "sport": "skating",
+    "academies": [
+      {
+        "id": "ska-1",
+        "name": "GlidePro Skating Rink",
+        "location": "Mayo International School",
+        "lat": 28.479320854203547,
+        "lng": 77.4125363,
+        "phone": "+918368662575",
+        "phone2": "+919811922193"
+      }
+    ]
+  },
+  {
+    "sport": "chess",
+    "academies": [
+      {
+        "id": "che-1",
+        "name": "Grandmaster Chess Club",
+        "location": "Mayo International School",
+        "lat": 28.631415200626055,
+        "lng": 77.31450256518987,
+        "phone": "+918368662575",
+        "phone2": "+919811922193"
+      }
+    ]
+  },
+  {
+    "sport": "zumba",
+    "academies": [
+      {
+        "id": "zum-1",
+        "name": "Strategien Zumba Studio",
+        "location": "Mayo International School",
+        "lat": 28.631415200626055,
+        "lng": 77.31450256518987,
+        "phone": "+918368662575",
+        "phone2": "+919811922193"
+      }
+    ]
+  },
+  {
+    "sport": "yoga",
+    "academies": [
+      {
+        "id": "yog-1",
+        "name": "Strategien Yoda Academy",
+        "location": "Mayo International School",
+        "lat": 28.631415200626055,
+        "lng": 77.31450256518987,
+        "phone": "+918368662575",
+        "phone2": "+919811922193"
+      }
+    ]
+  },
+  {
+    "sport": "football",
+    "academies": [
+      {
+        "id": "foo-1",
+        "name": "Strategien Football Academy",
+        "location": "Mayo International School",
+        "lat": 28.631415200626055,
+        "lng": 77.31450256518987,
+        "phone": "+918368662575",
+        "phone2": "+919811922193"
+      }
+    ]
+  }
+]

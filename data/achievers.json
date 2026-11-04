@@ -1,0 +1,23 @@
+[
+  {
+    "id": "a1",
+    "name": "Aarav Sharma",
+    "sport": "Cricket",
+    "club": "Downtown Cricket Center",
+    "photo": "https://picsum.photos/seed/achiever-1/500/600",
+    "stats": [
+      {
+        "label": "Matches",
+        "value": "128"
+      },
+      {
+        "label": "Runs",
+        "value": "5420"
+      },
+      {
+        "label": "Avg",
+        "value": "48.3"
+      }
+    ]
+  }
+]

@@ -1,0 +1,140 @@
+{
+  "equipment": [
+    {
+      "id": "eq1",
+      "name": "Cricket Bat",
+      "image": "/deals/equip/equip1.jpeg",
+      "desc": "Grade-A English willow bat for junior and senior players."
+    },
+    {
+      "id": "eq2",
+      "name": "Skates",
+      "image": "/deals/equip/equip2.jpeg",
+      "desc": "Lightweight inline boots with adjustable ankle support."
+    },
+    {
+      "id": "eq3",
+      "name": "Tournament Chess Set",
+      "image": "/deals/equip/equip3.jpeg",
+      "desc": "Weighted pieces with a roll-up vinyl board and timer."
+    },
+    {
+      "id": "eq4",
+      "name": "Yoga Mat",
+      "image": "/deals/equip/equip4.jpeg",
+      "desc": "Non-slip 6mm mat with alignment guides."
+    },
+    {
+      "id": "eq5",
+      "name": "Racqets",
+      "image": "https://picsum.photos/seed/deal-eq5/500/500",
+      "desc": "Full-carbon frame for a lightweight, powerful swing."
+    },
+    {
+      "id": "eq6",
+      "name": "Football",
+      "image": "/deals/equip/equip6.jpeg",
+      "desc": "FIFA-quality size 5 ball with textured grip."
+    },
+    {
+      "id": "eq7",
+      "name": "Cone",
+      "image": "/deals/equip/equip7.jpeg",
+      "desc": "FIFA-quality size 5 ball with textured grip."
+    },
+    {
+      "id": "eq8",
+      "name": "Cricket Balls",
+      "image": "/deals/equip/equip8.jpeg",
+      "desc": "FIFA-quality size 5 ball with textured grip."
+    },
+    {
+      "id": "eq9",
+      "name": "Hurdles",
+      "image": "/deals/equip/equip9.jpeg",
+      "desc": "FIFA-quality size 5 ball with textured grip."
+    },
+    {
+      "id": "eq10",
+      "name": "Shuttle Cock",
+      "image": "/deals/equip/equip10.jpeg",
+      "desc": "FIFA-quality size 5 ball with textured grip."
+    }
+  ],
+  "merchandise": [
+    {
+      "id": "mc1",
+      "name": "Academy Training Jersey",
+      "image": "/deals/merch/merch1.jpeg",
+      "desc": "Breathable moisture-wicking jersey in academy colors."
+    },
+    {
+      "id": "mc2",
+      "name": "Team Hoodie",
+      "image": "/deals/merch/merch2.jpeg",
+      "desc": "Cozy fleece hoodie with embroidered academy crest."
+    },
+    {
+      "id": "mc3",
+      "name": "Sports Cap",
+      "image": "/deals/merch/merch3.jpeg",
+      "desc": "Adjustable cap with breathable panels."
+    },
+    {
+      "id": "mc4",
+      "name": "Water Bottle",
+      "image": "/deals/merch/merch4.jpeg",
+      "desc": "750ml BPA-free bottle with a leak-proof lid."
+    },
+    {
+      "id": "mc5",
+      "name": "Gym Duffel Bag",
+      "image": "/deals/merch/merch5.jpeg",
+      "desc": "Spacious duffel with a dedicated shoe compartment."
+    },
+    {
+      "id": "mc6",
+      "name": "Wristband Set",
+      "image": "/deals/merch/merch6.jpeg",
+      "desc": "Pack of two sweat-absorbing wristbands."
+    }
+  ],
+  "facilities": [
+    {
+      "id": "fac1",
+      "name": "Cricket Ground",
+      "image": "https://picsum.photos/seed/deal-fac1/500/500",
+      "desc": "End-to-end cricket ground development, from leveling to outfield and boundary setup."
+    },
+    {
+      "id": "fac2",
+      "name": "Cricket Pitch (Natural & Turf)",
+      "image": "https://picsum.photos/seed/deal-fac2/500/500",
+      "desc": "Expert construction of both natural soil and artificial turf cricket pitches."
+    },
+    {
+      "id": "fac3",
+      "name": "Basketball Court",
+      "image": "https://picsum.photos/seed/deal-fac3/500/500",
+      "desc": "Full-size basketball court construction with professional flooring and hoops."
+    },
+    {
+      "id": "fac4",
+      "name": "Badminton Court",
+      "image": "https://picsum.photos/seed/deal-fac4/500/500",
+      "desc": "Indoor and outdoor badminton courts with regulation markings and surfaces."
+    },
+    {
+      "id": "fac5",
+      "name": "Tennis Court",
+      "image": "https://picsum.photos/seed/deal-fac5/500/500",
+      "desc": "Tennis court builds in hard, clay, or synthetic surfaces to your spec."
+    },
+    {
+      "id": "fac6",
+      "name": "Skating Ground",
+      "image": "https://picsum.photos/seed/deal-fac6/500/500",
+      "desc": "Smooth, durable skating grounds and rinks designed for speed and safety."
+    }
+  ]
+}

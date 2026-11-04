@@ -1,0 +1,30 @@
+[
+  {
+    "id": "t1",
+    "name": "Shambhu Nath",
+    "sport": "Cricket",
+    "bio": "Former first-class batsman with 12 years coaching youth academies.",
+    "photo": "/trainers/t1.jpeg"
+  },
+  {
+    "id": "t2",
+    "name": "Vaishali Mathur",
+    "sport": "Cricket",
+    "bio": "BCCI Level A Coach",
+    "photo": "/trainers/t2.jpeg"
+  },
+  {
+    "id": "t3",
+    "name": "Shirish",
+    "sport": "Cricket",
+    "bio": "Former Left Arm bowler with 4 years of experience in coaching youth talent.",
+    "photo": "/trainers/t3.jpeg"
+  },
+  {
+    "id": "t4",
+    "name": "Shashank Kumar",
+    "sport": "Chess",
+    "bio": "Passionate young chess coach dedicated to helping beginners master the fundamentals.",
+    "photo": "/trainers/t4.jpeg"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "g1",
+    "src": "/gallery/1.jpeg",
+    "alt": "Young cricketers practicing at the nets",
+    "width": 800,
+    "height": 1000
+  },
+  {
+    "id": "g2",
+    "src": "/gallery/2.jpeg",
+    "alt": "Skaters lined up at the start of a race",
+    "width": 800,
+    "height": 600
+  },
+  {
+    "id": "g3",
+    "src": "/gallery/3.jpeg",
+    "alt": "Chess players mid-tournament",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "id": "g4",
+    "src": "/gallery/4.jpeg",
+    "alt": "Zumba class in full swing",
+    "width": 800,
+    "height": 1100
+  },
+  {
+    "id": "g5",
+    "src": "/gallery/5.jpeg",
+    "alt": "Sunrise yoga session outdoors",
+    "width": 800,
+    "height": 600
+  },
+  {
+    "id": "g6",
+    "src": "/gallery/6.jpeg",
+    "alt": "Table tennis rally in an indoor hall",
+    "width": 800,
+    "height": 900
+  },
+  {
+    "id": "g7",
+    "src": "/gallery/7.jpeg",
+    "alt": "Badminton player leaping for a smash",
+    "width": 800,
+    "height": 700
+  },
+  {
+    "id": "g8",
+    "src": "/gallery/8.jpeg",
+    "alt": "Volleyball team celebrating a point",
+    "width": 800,
+    "height": 1000
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "c1",
+    "name": "Whistle",
+    "logo": "/collaborations/logo1.jpeg"
+  },
+  {
+    "id": "c2",
+    "name": "ZeroFour",
+    "logo": "/collaborations/logo2.jpeg"
+  },
+  {
+    "id": "c3",
+    "name": "Gems",
+    "logo": "/collaborations/logo3.jpeg"
+  },
+  {
+    "id": "c4",
+    "name": "Gems Infra",
+    "logo": "/collaborations/logo4.jpeg"
+  },
+  {
+    "id": "c5",
+    "name": "Sportler",
+    "logo": "/collaborations/logo5.svg"
+  }
+]

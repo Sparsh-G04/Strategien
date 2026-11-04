@@ -1,0 +1,26 @@
+[
+  {
+    "id": "m1",
+    "name": "Nupur",
+    "bio": "Former Hockey Player",
+    "photo": "/mentors/m1.jpeg"
+  },
+  {
+    "id": "m2",
+    "name": "Mukesh Sharma",
+    "bio": "Former  Basket Ball Player",
+    "photo": "/mentors/m2.jpeg"
+  },
+  {
+    "id": "m3",
+    "name": "Himanshu Tomar",
+    "bio": "Former Left Arm bowler with 15 years of experience in coaching young talent.",
+    "photo": "/mentors/m3.jpeg"
+  },
+  {
+    "id": "m4",
+    "name": "Rajni",
+    "bio": "Passionate young fitness coach.",
+    "photo": "/mentors/m4.jpeg"
+  }
+]

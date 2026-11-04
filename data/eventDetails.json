@@ -1,0 +1,63 @@
+{
+  "cri-u15-summer-cup": {
+    "title": "Summer Junior Cricket Cup",
+    "sport": "Cricket",
+    "category": "Under 15",
+    "summary": "A 3-day knockout tournament for budding cricketers under 15, hosted at Sports City Central Ground.",
+    "images": [
+      "https://picsum.photos/seed/cri-u15-g1/900/600",
+      "https://picsum.photos/seed/cri-u15-g2/900/600",
+      "https://picsum.photos/seed/cri-u15-g3/900/600",
+      "https://picsum.photos/seed/cri-u15-g4/900/600"
+    ],
+    "leaderboard": [
+      { "rank": 1, "team": "Downtown Cricket Center", "played": 3, "won": 3, "points": 6 },
+      { "rank": 2, "team": "Riverside Cricket Academy", "played": 3, "won": 2, "points": 4 },
+      { "rank": 3, "team": "Highland Willow Club", "played": 3, "won": 1, "points": 2 }
+    ],
+    "fixtures": [
+      { "date": "2026-07-10", "time": "09:00", "teams": "Downtown vs Riverside", "venue": "Central Ground", "result": "Downtown won by 5 wkts" },
+      { "date": "2026-07-11", "time": "10:30", "teams": "Highland vs Downtown", "venue": "Central Ground", "result": "Downtown won by 20 runs" },
+      { "date": "2026-07-12", "time": "15:00", "teams": "Final: Downtown vs Riverside", "venue": "Central Ground", "result": "TBD" }
+    ]
+  },
+  "ska-u15-speed": {
+    "title": "Junior Speed Skating Meet",
+    "sport": "Skating",
+    "category": "Under 15",
+    "summary": "Timed speed trials on the indoor track with age-group heats and finals.",
+    "images": [
+      "https://picsum.photos/seed/ska-u15-g1/900/600",
+      "https://picsum.photos/seed/ska-u15-g2/900/600",
+      "https://picsum.photos/seed/ska-u15-g3/900/600"
+    ],
+    "leaderboard": [
+      { "rank": 1, "team": "GlidePro Skating Rink", "played": 3, "won": 3, "points": 9 },
+      { "rank": 2, "team": "WheelWorks Academy", "played": 3, "won": 1, "points": 3 }
+    ],
+    "fixtures": [
+      { "date": "2026-06-14", "time": "10:00", "teams": "Heat 1 — 500m", "venue": "North Arena Complex", "result": "GlidePro 1st" },
+      { "date": "2026-06-14", "time": "11:30", "teams": "Heat 2 — 1000m", "venue": "North Arena Complex", "result": "GlidePro 1st" },
+      { "date": "2026-06-15", "time": "15:00", "teams": "Final — 1500m", "venue": "North Arena Complex", "result": "TBD" }
+    ]
+  },
+  "che-u13-blitz": {
+    "title": "Blitz Chess Championship",
+    "sport": "Chess",
+    "category": "Under 13",
+    "summary": "Fast-paced 5-minute blitz rounds. Swiss format, 7 rounds, live pairings.",
+    "images": [
+      "https://picsum.photos/seed/che-u13-g1/900/600",
+      "https://picsum.photos/seed/che-u13-g2/900/600",
+      "https://picsum.photos/seed/che-u13-g3/900/600"
+    ],
+    "leaderboard": [
+      { "rank": 1, "team": "Grandmaster Chess Club", "played": 7, "won": 6, "points": 6 },
+      { "rank": 2, "team": "Knight's Gambit Academy", "played": 7, "won": 5, "points": 5 }
+    ],
+    "fixtures": [
+      { "date": "2026-09-20", "time": "09:30", "teams": "Rounds 1–3", "venue": "Central Library Hall", "result": "Completed" },
+      { "date": "2026-09-20", "time": "13:00", "teams": "Rounds 4–7", "venue": "Central Library Hall", "result": "TBD" }
+    ]
+  }
+}
