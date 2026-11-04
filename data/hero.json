@@ -1,8 +1,8 @@
 [
-  { "id": "h1", "src": "/banner/banner1.jpeg", "alt": "Young athletes training on the field at sunrise" },
-  { "id": "h2", "src": "/banner/banner2.jpeg", "alt": "Coach guiding players during a practice session" },
-  { "id": "h3", "src": "/banner/banner3.jpeg", "alt": "Indoor court action during a tournament" },
-  { "id": "h4", "src": "/banner/banner4.jpeg", "alt": "Team celebrating a win together" },
-  { "id": "h5", "src": "/banner/banner5.jpeg", "alt": "Athletes lined up ready to compete" },
-  { "id": "h6", "src": "/banner/banner6.jpeg", "alt": "Players celebrating together after a match" }
+  { "id": "h1", "src": "/Banner/banner1.jpeg", "alt": "Young athletes training on the field at sunrise" },
+  { "id": "h2", "src": "/Banner/banner2.jpeg", "alt": "Coach guiding players during a practice session" },
+  { "id": "h3", "src": "/Banner/banner3.jpeg", "alt": "Indoor court action during a tournament" },
+  { "id": "h4", "src": "/Banner/banner4.jpeg", "alt": "Team celebrating a win together" },
+  { "id": "h5", "src": "/Banner/banner5.jpeg", "alt": "Athletes lined up ready to compete" },
+  { "id": "h6", "src": "/Banner/banner6.jpeg", "alt": "Players celebrating together after a match" }
 ]
