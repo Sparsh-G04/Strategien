@@ -11,7 +11,7 @@
         "phone": "+918368662575",
         "phone2": "+919811922193"
       },
-      {
+             {
         "id": "cri-2",
         "name": "Strategien Cricket Ground",
         "location": "Strategien Cricket Ground",
@@ -19,7 +19,17 @@
         "lng": 77.4125363,
         "phone": "+918368662575",
         "phone2": "+919811922193"
+      },
+      {
+        "id": "cri-3",
+        "name": "Bhawani Shankar Inter College",
+        "location": "Bhawani Shankar Inter College",
+        "lat": 28.548695364232092,
+        "lng":  77.36109456765577,
+        "phone": "+918368662575",
+        "phone2": "+919811922193"
       }
+   
     ]
   },
   {
@@ -27,7 +37,7 @@
     "academies": [
       {
         "id": "ska-1",
-        "name": "GlidePro Skating Rink",
+        "name": "Skating Rink",
         "location": "Mayo International School",
         "lat": 28.479320854203547,
         "lng": 77.4125363,
@@ -55,7 +65,7 @@
     "academies": [
       {
         "id": "zum-1",
-        "name": "Strategien Zumba Studio",
+        "name": "Zumba Studio",
         "location": "Mayo International School",
         "lat": 28.631415200626055,
         "lng": 77.31450256518987,
@@ -69,7 +79,7 @@
     "academies": [
       {
         "id": "yog-1",
-        "name": "Strategien Yoda Academy",
+        "name": "Yoda Academy",
         "location": "Mayo International School",
         "lat": 28.631415200626055,
         "lng": 77.31450256518987,

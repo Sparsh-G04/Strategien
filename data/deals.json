@@ -40,25 +40,25 @@
       "id": "eq7",
       "name": "Cone",
       "image": "/deals/equip/equip7.jpeg",
-      "desc": "FIFA-quality size 5 ball with textured grip."
+      "desc": "High-visibility markers for agility, slalom, and boundary drills."
     },
     {
       "id": "eq8",
       "name": "Cricket Balls",
       "image": "/deals/equip/equip8.jpeg",
-      "desc": "FIFA-quality size 5 ball with textured grip."
+      "desc": "Raised-seam match and net balls for reliable swing and bounce."
     },
     {
       "id": "eq9",
       "name": "Hurdles",
       "image": "/deals/equip/equip9.jpeg",
-      "desc": "FIFA-quality size 5 ball with textured grip."
+      "desc": "Lightweight speed hurdles for stride spacing and plyometrics."
     },
     {
       "id": "eq10",
       "name": "Shuttle Cock",
       "image": "/deals/equip/equip10.jpeg",
-      "desc": "FIFA-quality size 5 ball with textured grip."
+      "desc": "Balanced badminton shuttlecocks for steady flight and crisp rallies."
     }
   ],
   "merchandise": [
@@ -103,37 +103,37 @@
     {
       "id": "fac1",
       "name": "Cricket Ground",
-      "image": "https://picsum.photos/seed/deal-fac1/500/500",
+      "image": "/deals/sport_cons/sports_cons.jpeg",
       "desc": "End-to-end cricket ground development, from leveling to outfield and boundary setup."
     },
     {
       "id": "fac2",
       "name": "Cricket Pitch (Natural & Turf)",
-      "image": "https://picsum.photos/seed/deal-fac2/500/500",
+      "image": "/deals/sport_cons/sports_cons.jpeg",
       "desc": "Expert construction of both natural soil and artificial turf cricket pitches."
     },
     {
       "id": "fac3",
       "name": "Basketball Court",
-      "image": "https://picsum.photos/seed/deal-fac3/500/500",
+      "image": "/deals/sport_cons/sports_cons.jpeg",
       "desc": "Full-size basketball court construction with professional flooring and hoops."
     },
     {
       "id": "fac4",
       "name": "Badminton Court",
-      "image": "https://picsum.photos/seed/deal-fac4/500/500",
+      "image": "/deals/sport_cons/sports_cons.jpeg",
       "desc": "Indoor and outdoor badminton courts with regulation markings and surfaces."
     },
     {
       "id": "fac5",
       "name": "Tennis Court",
-      "image": "https://picsum.photos/seed/deal-fac5/500/500",
+      "image": "/deals/sport_cons/sports_cons.jpeg",
       "desc": "Tennis court builds in hard, clay, or synthetic surfaces to your spec."
     },
     {
       "id": "fac6",
       "name": "Skating Ground",
-      "image": "https://picsum.photos/seed/deal-fac6/500/500",
+      "image": "/deals/sport_cons/sports_cons.jpeg",
       "desc": "Smooth, durable skating grounds and rinks designed for speed and safety."
     }
   ]

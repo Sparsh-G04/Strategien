@@ -29,7 +29,7 @@ export default function DealsView() {
     <div className="container-page py-8 lg:py-12">
       <SectionHeading
         title="Deals In"
-        subtitle="Shop sports equipment, Strategien academy merchandise and Sports Facility Construction."
+        subtitle="Your One Stop partner for sports Equipments, Merchandise and Sports Infrastructure."
         as="h1"
       />
 
